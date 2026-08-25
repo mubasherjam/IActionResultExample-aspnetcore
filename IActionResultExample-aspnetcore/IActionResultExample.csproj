@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\..\..\..\Downloads\sample.pdf" Link="wwwroot\sample.pdf" />
+    <None Include="..\..\..\..\..\Downloads\sample1.pdf" Link="wwwroot\sample1.pdf" />
+  </ItemGroup>
+
+</Project>
